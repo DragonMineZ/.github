@@ -52,6 +52,7 @@ Luigga
 rfyami
 ApriQzeng
 ZamasLV
+CerdonioMC
 # Auto-added by the bot (/beta-access and Patreon gifts). New entries are appended below.
 DodoNoobLORD
 CalamityKage
